@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: oklch(98.5% 0.002 247.839);
+}
+
+p{
+    margin-bottom: 30px;
+    color: oklch(44.2% 0.017 285.786);
+}
+
+.botao{
+    color: oklch(44.2% 0.017 285.786);
+}
+
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    color: oklch(44.2% 0.017 285.786);
+}
+
+@media (max-width: 767px){
+}
+
+@media (min-width: 1025px){
+}
